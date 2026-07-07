@@ -80,7 +80,7 @@ The decoder successfully activates only one output corresponding to the applied 
 
 ### Encoder Waveform
 
-![Encoder Waveform](Encoder%20wave.png)
+![Encoder Waveform](encoder%20wave.png)
 
 ### Decoder Waveform
 
