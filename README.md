@@ -74,23 +74,17 @@ The decoder successfully activates only one output corresponding to the applied 
 
 ---
 
+
+
 ## Waveforms
 
 ### Encoder Waveform
 
-Upload your encoder waveform image as **encoder wave.png** and add:
-
-```markdown
-![Encoder Waveform](encoder wave.png)
-```
+![Encoder Waveform](Encoder%20wave.png)
 
 ### Decoder Waveform
 
-Upload your decoder waveform image as **Decoder wave.png** and add:
-
-```markdown
-![Decoder Waveform](Decoder wave.png)
-```
+![Decoder Waveform](Decoder%20wave.png)
 
 ---
 
